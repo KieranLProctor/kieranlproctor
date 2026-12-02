@@ -3,13 +3,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 22 hrs 55 mins
+Total Time: 22 hrs 57 mins
 
-JavaScript      9 hrs 13 mins         █████████▒░░░░░░░░░░░░░░░   37.28 %
-Markdown        6 hrs 6 mins          ██████▒░░░░░░░░░░░░░░░░░░   24.67 %
-PHP             2 hrs 58 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.03 %
-Other           1 hr 50 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 %
-YAML            57 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 %
+JavaScript      11 hrs 31 mins        ███████████▓░░░░░░░░░░░░░   47.22 %
+Markdown        4 hrs 43 mins         █████░░░░░░░░░░░░░░░░░░░░   19.35 %
+PHP             2 hrs 10 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.92 %
+Other           1 hr 27 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.94 %
+YAML            1 hr 5 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 %
 ```
 
 <!--END_SECTION:waka-->
