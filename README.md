@@ -3,13 +3,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 30 hrs 5 mins
+Total Time: 30 hrs 29 mins
 
-JavaScript   9 hrs 3 mins          ███████░░░░░░░░░░░░░░░░░░   28.43 %
-Markdown     6 hrs 53 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.62 %
-C++          5 hrs 34 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.49 %
-TypeScript   2 hrs 29 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 %
-Other        1 hr 46 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.56 %
+JavaScript   8 hrs 50 mins         ███████░░░░░░░░░░░░░░░░░░   27.47 %
+Markdown     6 hrs 50 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.22 %
+C++          6 hrs 9 mins          ████▓░░░░░░░░░░░░░░░░░░░░   19.11 %
+TypeScript   2 hrs 29 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 %
+Other        1 hr 43 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.34 %
 ```
 
 <!--END_SECTION:waka-->
